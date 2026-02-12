@@ -1,0 +1,4 @@
+[mcp_servers.supabase]
+command = "C:\\Program Files\\nodejs\\npx.cmd"
+args = ["-y", "@supabase/mcp-server-supabase@latest", "--project-ref=gbtlbmxxkyaeocvjhyjw"]
+env = { "SUPABASE_ACCESS_TOKEN" = "sbp_f2fd4c430e2af495efd2f9d3d7542deae0181953" }
